@@ -468,7 +468,6 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 
 == Deprecations in Spring Boot 4.1.0
 
-* `org.springframework.boot.jdbc.DatabaseDriver.DERBY`
-* `org.springframework.boot.jdbc.EmbeddedDatabaseConnection.DERBY`
+* `org.springframework.boot.jdbc.DatabaseDriver.DERBY` and `org.springframework.boot.jdbc.EmbeddedDatabaseConnection.DERBY`
 * Properties and classes for configuring the Dynatrace V1 API, in favor of using the V2 API
 * Given its decrease in popularity and support, the LiveReload feature in Devtools is deprecated with no replacement.
