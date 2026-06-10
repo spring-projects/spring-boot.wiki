@@ -183,6 +183,14 @@ A complete list of all supported variables and their corresponding Spring Boot c
 
 
 
+=== SSL Support for RabbitMQ Streams
+
+Auto-configuration of SSL is now supported when using RabbitMQ Streams.
+To enable the support, set `spring.rabbitmq.stream.ssl.enabled` to `true` or use `spring.rabbitmq.stream.ssl.bundle` to configure the SSL bundle to use.
+SSL is also supported when using RabbitMQ Streams with Docker Compose or Testcontainers.
+
+
+
 === Service Connections to RabbitMQ Streams
 
 Service connections to RabbitMQ Streams are now supported with both Testcontainers and Docker Compose.
@@ -273,14 +281,6 @@ Auto-configuration for Spring Batch using MongoDB is provided, alongside a new `
 
 The schema required to run Spring Batch jobs can be created automatically on startup by settings the `spring.batch.data.mongo.schema.initialize` property to `true`.
 By default, the default schema is applied but a custom newline-delimited JSON script can be provided.
-
-
-
-=== SSL Support for RabbitMQ Streams
-
-Auto-configuration of SSL is now supported when using RabbitMQ Streams.
-To enable the support, set `spring.rabbitmq.stream.ssl.enabled` to `true` or use `spring.rabbitmq.stream.ssl.bundle` to configure the SSL bundle to use.
-SSL is also supported when using RabbitMQ Streams with Docker Compose or Testcontainers.
 
 
 
