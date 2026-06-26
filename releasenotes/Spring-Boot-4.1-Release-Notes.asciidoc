@@ -50,7 +50,7 @@ The `spring.data.jpa.repositories.bootstrap-mode` property has been refined to b
 === ReactorClientHttpRequestFactoryBuilder and ReactorClientHttpConnectorBuilder defaults
 
 Defaults for `ReactorClientHttpRequestFactoryBuilder` and `ReactorClientHttpConnectorBuilder` have been updated to align with Spring Framework.
-Specifically, `proxyWithSystemProperties()` is not configured on the underling `HttpClient`.
+Specifically, `proxyWithSystemProperties()` is now configured on the underlying `HttpClient`.
 
 If you want different defaults, you can use the `withHttpClientDefaults` method, or the `withoutHttpClientDefaults` method to remove defaults entirely.
 
