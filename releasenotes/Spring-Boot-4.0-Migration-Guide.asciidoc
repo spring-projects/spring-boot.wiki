@@ -1116,6 +1116,14 @@ Where a Jackson 2 `JsonParser.Feature` has an equivalent Jackson 3 `JsonReadFeat
 As of Spring Boot 4, Jackson will detect all modules present on the classpath and will register them with the mapper instances. In Spring Boot 3, only "well-known" modules were registered automatically. You can disable this new behavior by setting the `spring.jackson.find-and-add-modules=false` property.
 
 
+
+==== Format-Specific Mappers
+As part of upgrading to Jackson 3, Spring Boot now auto-configures format-specific mappers.
+A `JsonMapper` is auto-configured for working with JSON and an `XmlMapper` for working with XML.
+To replace one of these auto-configured beans, defining an `ObjectMapper` bean is no longer sufficient.
+Define a `JsonMapper` or `XmlMapper` bean instead.
+
+
 ==== Jackson 2 Compatibility
 
 To help with migrating from Jackson 2 to Jackson 3, the `spring.jackson.use-jackson2-defaults` property has been introduced. 
