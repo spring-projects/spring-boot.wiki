@@ -16,6 +16,14 @@ Please ensure that you aren't calling deprecated methods before upgrading.
 
 
 
+=== AMQP 0.9 support moved
+With the introduction of AMQP 1.0 support, users should make a choice when upgrading:
+
+. Stay on AMQP 0.9 support, which requires migrating from `spring-boot-starter-amqp` to `spring-boot-start-rabbitmq`.
+. Use AMQP 1.0 support, which requires migrating from `spring-boot-starter-amqp` to `spring-boot-start-amqp-rabbitmq`.
+
+
+
 === Harmonization of Sets and Maps in Configuration Properties
 Configuration properties that are shipped by Spring Boot now use the same implementation as the binder for consistency.
 Binding to those types now keeps the order specified in the configuration file consistently.
@@ -30,6 +38,18 @@ You may be impacted if you were relying on the order by reading the raw Set or M
 
 == New and Noteworthy
 TIP: Check link:Spring-Boot-4.2.0-M1-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
+
+
+
+=== AMQP 1.0 Support
+
+Support for AMQP 1.0 has been added:
+
+. Generic support using QPid Proton, suitable to connect to any AMQP 1.0-compliant broker.
+Check the https://docs.spring.io/spring-amqp/reference/4.1/amqp10-client.html[Spring AMQP reference guide] for more details.
+. https://docs.spring.io/spring-amqp/reference/rabbitmq-amqp-client.html[RabbitMQ AMQP 1.0 Support] that has more features tailored for RabbitMQ.
+
+The existing AMQP 0.9 support is still available, and users should migrate to  `spring-boot-starter-rabbitmq`.
 
 
 
