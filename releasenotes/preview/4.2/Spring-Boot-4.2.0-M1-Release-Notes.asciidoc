@@ -16,6 +16,14 @@ Please ensure that you aren't calling deprecated methods before upgrading.
 
 
 
+=== Harmonization of Sets and Maps in Configuration Properties
+Configuration properties that are shipped by Spring Boot now use the same implementation as the binder for consistency.
+Binding to those types now keeps the order specified in the configuration file consistently.
+
+You may be impacted if you were relying on the order by reading the raw Set or Map.
+
+
+
 === Minimum Requirements Changes
 
 
