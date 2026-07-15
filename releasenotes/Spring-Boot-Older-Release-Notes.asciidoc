@@ -1,5 +1,7 @@
 The following release notes are available for older versions of Spring Boot:
 
+- link:Spring-Boot-3.4-Release-Notes[v3.4]
+- link:Spring-Boot-3.3-Release-Notes[v3.3]
 - link:Spring-Boot-3.2-Release-Notes[v3.2]
 - link:Spring-Boot-3.1-Release-Notes[v3.1]
 - link:Spring-Boot-3.0-Release-Notes[v3.0]
