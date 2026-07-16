@@ -70,7 +70,7 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 * `ApplicationHome` and `ApplicationTemp` exposes convenient `java.nio.file.Path`.
 * Plugin management for  `hibernate-maven-plugin` has been added.
 If you were providing a version, you can omit it if you are using Maven with `spring-boot-starter-parent`.
-
+* The timeout to start a JMS connection for health check is now configurable using `management.health.jms.start-timeout`.
 
 
 == Deprecations in Spring Boot 4.2.0-M1
