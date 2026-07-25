@@ -16,6 +16,21 @@ Please ensure that you aren't calling deprecated methods before upgrading.
 
 
 
+=== Deprecation of RestTemplate Support
+With Spring Framework 7.1 deprecating `RestTemplate` for removal, Spring Boot's supporting infrastructure has been deprecated as well, in favor of `RestClient`:
+
+- `RestTemplateAutoConfiguration` and `RestTemplateObservationAutoConfiguration`.
+- `RestTemplateBuilder`, `RestTemplateBuilderConfigurer`, and `RestTemplateBuilderClientHttpRequestInitializer`.
+- `RestTemplateCustomizer`, `RestTemplateRequestCustomizer`, and `ObservationRestTemplateCustomizer`.
+- `MockRestServiceServerAutoConfiguration`, `MockServerRestTemplateCustomizer`, and `RootUriRequestExpectationManager` (in `spring-boot-restclient-test`).
+
+Applications that build a `RestTemplate` using the auto-configured `RestTemplateBuilder` should migrate to `RestClient.Builder` instead.
+Customizations applied through a `RestTemplateCustomizer` bean have an equivalent using `RestClientCustomizer`, and tests relying on `@RestClientTest` with `MockRestServiceServer` should configure a `RestClient.Builder` rather than a `RestTemplateBuilder`.
+
+The reference documentation section on "Calling REST Services with RestClient and WebClient" no longer covers `RestTemplate`.
+
+
+
 === AMQP 0.9 support moved
 With the introduction of AMQP 1.0 support, users should make a choice when upgrading:
 
