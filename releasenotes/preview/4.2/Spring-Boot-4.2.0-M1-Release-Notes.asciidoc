@@ -75,6 +75,16 @@ The existing AMQP 0.9 support is still available, and users should migrate to  `
 
 
 
+=== Image-Based Build Cache Support for Buildpacks
+Building OCI images using Cloud Native Buildpacks now supports image-based caches for the build cache (buildCache).
+This allows cache layers to be published to and restored from a container image registry in addition to local Docker volumes and bind mounts.
+
+You can configure an image cache in the {boot-docs}/gradle-plugin/packaging-oci-image.html[Gradle plugin] or {boot-docs}/maven-plugin/build-image.html[Maven Plugin].
+
+Note that `buildWorkspace` and `launchCache` continue to support local caches (Docker volumes and bind mounts) only.
+
+
+
 === Dependency Upgrades
 Spring Boot 4.2.0-M1 moves to new versions of several Spring projects:
 
