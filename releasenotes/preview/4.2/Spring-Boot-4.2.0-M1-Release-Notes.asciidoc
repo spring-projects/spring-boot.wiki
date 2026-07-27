@@ -16,7 +16,7 @@ Please ensure that you aren't calling deprecated methods before upgrading.
 
 
 
-=== Deprecation of RestTemplate Support
+=== Deprecation of (Test)RestTemplate Support
 With Spring Framework 7.1 deprecating `RestTemplate` for removal, Spring Boot's supporting infrastructure has been deprecated as well, in favor of `RestClient`:
 
 - `RestTemplateAutoConfiguration` and `RestTemplateObservationAutoConfiguration`.
@@ -29,12 +29,12 @@ Customizations applied through a `RestTemplateCustomizer` bean have an equivalen
 
 The reference documentation section on "Calling REST Services with RestClient and WebClient" no longer covers `RestTemplate`.
 
-=== Deprecation of TestRestTemplate
+For tests, `TestRestTemplate` is deprecated as well.
+There are several options for replacements, but `RestTestClient` is an obvious choice.
+You can annotate your test class with `@AutoConfigureRestTestClient` and get a `RestTestClient` injected that uses a mock transport or issues requests against a live server, depending on the type of test.
+The API is very similar to `RestClient` and has built-in assertions.
 
-Because `TestRestTemplate` is directly related to `RestTemplate`, we are also deprecating this class.
-There are several options for replacements, but `RestTestClient` is an obvious choice. You can annotate your test class with `@AutoConfigureRestTestClient` and get a `RestTestClient` injected that uses a mock transport or issues requests against a live server, depending on the type of test. The API is very similar to `RestClient` and has built-in assertions.
-
-You can learn more in the https://docs.spring.io/spring-framework/reference/testing/resttestclient.html#page-title[Spring Framework reference documentation about `RestTestClient`].
+You can learn more in the {framework-docs}/testing/resttestclient.html[Spring Framework reference documentation about `RestTestClient`].
 
 
 
@@ -64,7 +64,6 @@ TIP: Check link:Spring-Boot-4.2.0-M1-Configuration-Changelog[the configuration c
 
 
 === AMQP 1.0 Support
-
 Support for AMQP 1.0 has been added:
 
 . Generic support using QPid Proton, suitable to connect to any AMQP 1.0-compliant broker.
