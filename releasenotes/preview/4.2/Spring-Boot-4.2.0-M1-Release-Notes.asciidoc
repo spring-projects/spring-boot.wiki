@@ -29,6 +29,13 @@ Customizations applied through a `RestTemplateCustomizer` bean have an equivalen
 
 The reference documentation section on "Calling REST Services with RestClient and WebClient" no longer covers `RestTemplate`.
 
+=== Deprecation of TestRestTemplate
+
+Because `TestRestTemplate` is directly related to `RestTemplate`, we are also deprecating this class.
+There are several options for replacements, but `RestTestClient` is an obvious choice. You can annotate your test class with `@AutoConfigureRestTestClient` and get a `RestTestClient` injected that uses a mock transport or issues requests against a live server, depending on the type of test. The API is very similar to `RestClient` and has built-in assertions.
+
+You can learn more in the https://docs.spring.io/spring-framework/reference/testing/resttestclient.html#page-title[Spring Framework reference documentation about `RestTestClient`].
+
 
 
 === AMQP 0.9 support moved
