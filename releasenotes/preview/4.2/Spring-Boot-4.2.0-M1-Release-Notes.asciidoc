@@ -120,7 +120,7 @@ If you were providing a version, you can omit it if you are using Maven with `sp
 * The timeout to start a JMS connection for health check is now configurable using `management.health.jms.start-timeout`.
 * Graceful shutdown with Jetty uses `GracefulHandle` rather than `StatisticsHandler`.
 * The global timeout can be configured using `RetryPolicySettings`.
-
+* Tests that use `spring-boot-micrometer-metrics-test` no longer add their `MeterRegistry` beans to Micrometer's global registry by default, preventing meter registries from pinning cached application contexts between tests. Use `@AutoConfigureMetrics(useGlobalRegistry = true)` or set `management.metrics.use-global-registry=true` explicitly to opt back in.
 
 
 == Deprecations in Spring Boot 4.2.0-M1
