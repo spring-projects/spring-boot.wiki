@@ -53,7 +53,7 @@ bomr.github.password=github_pat_…
 `bomr.github.password` should be a https://github.blog/2022-10-18-introducing-fine-grained-personal-access-tokens-for-github/[fine-grained personal access token].
 The token should have `spring-projects` as the resource owner, grant access to `spring-projects/spring-boot` with read and write permissions for issues and nothing more.
 
-If you Bomr to work with a release train, you need an additional property:
+If you want Bomr to work with a release train, you need an additional property:
 
 [source,properties]
 ----
