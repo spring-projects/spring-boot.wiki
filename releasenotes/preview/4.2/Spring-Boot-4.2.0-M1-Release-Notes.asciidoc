@@ -45,6 +45,12 @@ With the introduction of AMQP 1.0 support, users should make a choice when upgra
 . Use AMQP 1.0 support, which requires migrating from `spring-boot-starter-amqp` to `spring-boot-start-amqp-rabbitmq`.
 
 
+=== Forward HTTP headers behavior change
+
+As of Spring Framework 7.1, using the `ForwardedHeaderFilter` https://github.com/spring-projects/spring-framework/issues/37072#issuecomment-5103802394[requires you to specify whether it should use the standard "Forwarded" or "X-Forwarded" headers]. We have reflected this behavior change in Spring Boot: when `server.forward-headers-strategy=FRAMEWORK` strategy is selected, the `"X-Forwarded-*"` headers variant will be used by default, but can be customized with `spring.mvc.forwarded-headers.header-format` or `spring.webflux.forwarded-headers.header-format`. Note that the `FRAMEWORK` strategy now only applies to Spring MVC or Spring WebFlux applications, whereas this would apply to Servlet applications in general.
+
+The native embedded HTTP server support (Tomcat, Jetty and Reactor Netty) has improved and you can now also select the header format with configuration properties. See the reference documentation on https://docs.spring.io/spring-boot/4.2-SNAPSHOT/how-to/webserver.html#howto.webserver.use-behind-a-proxy-server[Running Behind a Front-end Proxy Server] for more information.
+
 
 === Harmonization of Sets and Maps in Configuration Properties
 Configuration properties that are shipped by Spring Boot now use the same implementation as the binder for consistency.
