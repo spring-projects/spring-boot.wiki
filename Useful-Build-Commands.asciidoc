@@ -53,6 +53,14 @@ bomr.github.password=github_pat_…
 `bomr.github.password` should be a https://github.blog/2022-10-18-introducing-fine-grained-personal-access-tokens-for-github/[fine-grained personal access token].
 The token should have `spring-projects` as the resource owner, grant access to `spring-projects/spring-boot` with read and write permissions for issues and nothing more.
 
+If you Bomr to work with a release train, you need an additional property:
+
+[source,properties]
+----
+bomr.github.release-train-token=github_pat_…
+----
+
+`bomr.github.release-train-token` should also be a fine-grained personal access token. It should have `spring-io` as the resource owner and provide read access to the contents of `spring-io/release-train` and nothing more.
 
 
 === Upgrading to New Releases
@@ -72,6 +80,8 @@ or for 4.0.x or later:
 ----
 $ ./gradlew --no-scan platform:spring-boot-dependencies:bomrUpgrade --milestone=4.0.1
 ----
+
+If you're running Bomr on a release branch, you can use `--release-train=<train-identifier>` to use the train's versions as a source of upgrades.
 
 When working on a maintenance branch, you would typically merge forward using `--strategy=ours`:
 
