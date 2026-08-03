@@ -97,6 +97,7 @@ Spring Boot 4.2.0-M1 moves to new versions of several Spring projects:
 
 Numerous third-party dependencies have also been updated, some of the more noteworthy of which are the following:
 
+* https://activemq.apache.org/components/classic/download/classic-06-03-00[ActiveMQ 6.3.0]
 * https://activemq.apache.org/components/artemis/download/release-notes-2.55.0[Artemis 2.55.0]
 * https://commons.apache.org/proper/commons-codec/changes.html#a1.22.0[Commons Codec 1.22.0]
 * https://commons.apache.org/proper/commons-logging/changes-report.html#a1.4.0[Commons Logging 1.4.0]
@@ -107,14 +108,17 @@ Numerous third-party dependencies have also been updated, some of the more notew
 * https://github.com/infinispan/infinispan/releases/tag/16.2.1[Infinispan 16.2.1]
 * https://github.com/json-path/JsonPath/releases/tag/json-path-3.0.0[Json Path 3.0.0]
 * https://junit.org/junit5/docs/6.1.2/release-notes[JUnit Jupiter 6.1.2]
+* https://github.com/JetBrains/kotlin/releases/tag/v2.4.10[Kotlin 2.4.10]
+* https://github.com/Kotlin/kotlinx.coroutines/releases/tag/1.11.0[Kotlin Coroutines 1.11.0]
 * https://github.com/apache/logging-log4j2/releases/tag/rel%2F2.26.1[Log4j2 2.26.1]
+* Logback 1.6.1
 * https://github.com/apache/maven-dependency-plugin/releases/tag/maven-dependency-plugin-3.11.0[Maven Dependency Plugin 3.11.0]
 * https://github.com/apache/maven-invoker-plugin/releases/tag/maven-invoker-plugin-3.10.1[Maven Invoker Plugin 3.10.1]
+* Oracle Database 23.26.3.0.0
 * https://github.com/rabbitmq/rabbitmq-stream-java-client/releases/tag/v1.8.0[RabbitMQ Stream Client 1.8.0]
 * https://github.com/SeleniumHQ/selenium/releases/tag/selenium-4.46.0[Selenium 4.46.0]
 * https://github.com/SeleniumHQ/htmlunit-driver/releases/tag/4.46.0[Selenium HtmlUnit 4.46.0]
-* https://github.com/xmlunit/xmlunit/releases/tag/v2.12.0[XmlUnit2 2.12.0]
-
+* https://github.com/xmlunit/xmlunit/releases/tag/v2.13.0[XmlUnit2 2.13.0]
 
 
 === Miscellaneous
