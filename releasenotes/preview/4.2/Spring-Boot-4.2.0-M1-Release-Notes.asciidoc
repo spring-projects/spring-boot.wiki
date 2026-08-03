@@ -114,6 +114,9 @@ Numerous third-party dependencies have also been updated, some of the more notew
 * Logback 1.6.1
 * https://github.com/apache/maven-dependency-plugin/releases/tag/maven-dependency-plugin-3.11.0[Maven Dependency Plugin 3.11.0]
 * https://github.com/apache/maven-invoker-plugin/releases/tag/maven-invoker-plugin-3.10.1[Maven Invoker Plugin 3.10.1]
+* https://github.com/mongodb/mongo-java-driver/releases/tag/r5.9.0[MongoDB 5.9.0]
+* https://github.com/open-telemetry/opentelemetry-java/releases/tag/v1.64.0[OpenTelemetry 1.64.0]
+* https://github.com/prometheus/client_java/releases/tag/v1.8.0[Prometheus Client 1.8.0]
 * Oracle Database 23.26.3.0.0
 * https://github.com/rabbitmq/rabbitmq-stream-java-client/releases/tag/v1.8.0[RabbitMQ Stream Client 1.8.0]
 * https://github.com/SeleniumHQ/selenium/releases/tag/selenium-4.46.0[Selenium 4.46.0]
