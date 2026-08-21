@@ -93,7 +93,17 @@ Note that `buildWorkspace` and `launchCache` continue to support local caches (D
 === Dependency Upgrades
 Spring Boot 4.2.0-M1 moves to new versions of several Spring projects:
 
-* ...
+* https://github.com/micrometer-metrics/micrometer/releases/tag/v1.18.0-M1[Micrometer 1.18.0-M1]
+* https://github.com/micrometer-metrics/tracing/releases/tag/v1.8.0-M2[Micrometer Tracing 1.8.0-M2]
+* https://github.com/reactor/reactor/releases/tag/2026.0.0-M1[Reactor Bom 2026.0.0-M1]
+* https://github.com/spring-projects/spring-amqp/releases/tag/v4.2.0-M1[Spring AMQP 4.2.0-M1]
+* https://github.com/spring-projects/spring-batch/releases/tag/v6.1.0-M1[Spring Batch 6.1.0-M1]
+* https://github.com/spring-projects/spring-data-bom/releases/tag/2026.1.0-M1[Spring Data 2026.1.0-M1]
+* https://github.com/spring-projects/spring-framework/releases/tag/v7.1.0-M1[Spring Framework 7.1.0-M1]
+* https://github.com/spring-projects/spring-hateoas/releases/tag/3.2.0-M1[Spring HATEOAS 3.2.0-M1]
+* https://github.com/spring-projects/spring-integration/releases/tag/v7.2.0-M1[Spring Integration 7.2.0-M1]
+* https://github.com/spring-projects/spring-kafka/releases/tag/v4.2.0-M1[Spring Kafka 4.2.0-M1]
+* https://github.com/spring-projects/spring-security/releases/tag/7.2.0-M1[Spring Security 7.2.0-M1]
 
 Numerous third-party dependencies have also been updated, some of the more noteworthy of which are the following:
 
