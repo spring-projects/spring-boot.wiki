@@ -41,8 +41,8 @@ You can learn more in the {framework-docs}/testing/resttestclient.html[Spring Fr
 === AMQP 0.9 support moved
 With the introduction of AMQP 1.0 support, users should make a choice when upgrading:
 
-. Stay on AMQP 0.9 support, which requires migrating from `spring-boot-starter-amqp` to `spring-boot-start-rabbitmq`.
-. Use AMQP 1.0 support, which requires migrating from `spring-boot-starter-amqp` to `spring-boot-start-amqp-rabbitmq`.
+. Stay on AMQP 0.9 support, which requires migrating from `spring-boot-starter-amqp` to `spring-boot-starter-rabbitmq`.
+. Use AMQP 1.0 support, which requires migrating from `spring-boot-starter-amqp` to `spring-boot-starter-amqp-rabbitmq`.
 
 
 === Forward HTTP headers behavior change
