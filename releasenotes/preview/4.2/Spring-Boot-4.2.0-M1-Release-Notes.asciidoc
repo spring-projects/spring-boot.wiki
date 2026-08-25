@@ -88,24 +88,6 @@ You can configure an image cache in the {boot-docs}/gradle-plugin/packaging-oci-
 
 Note that `buildWorkspace` and `launchCache` continue to support local caches (Docker volumes and bind mounts) only.
 
-=== Observability improvements
-
-==== Common OTLP Configuration Fallback
-
-The OTLP endpoint, headers, and compression can now be configured once under `management.opentelemetry.otlp` and shared across the tracing, logging, and metrics exporters. Each signal-specific property still takes precedence when set, and falls back to the common value otherwise:
-
-* `management.opentelemetry.otlp.endpoint` - used when a signal has no endpoint of its own configured, with the OTLP signal path (`/v1/traces`, `/v1/logs`, `/v1/metrics`) appended automatically for HTTP transport.
-* `management.opentelemetry.otlp.headers` - merged with any signal-specific headers, which take precedence on conflicting keys.
-* `management.opentelemetry.otlp.compression` - used when a signal has no compression of its own configured.
-
-==== Configurable Tracing MDC Keys
-The MDC keys under which Micrometer Tracing puts the trace and span IDs can now be customized:
-
-* `management.tracing.mdc.trace-id-key` - key for the trace ID, `traceId` by default.
-* `management.tracing.mdc.span-id-key` - key for the span ID, `spanId` by default.
-
-Both keys are applied to OpenTelemetry and Brave, and the default correlation ID in the log output follows them automatically, so log correlation keeps working without any further configuration.
-
 
 === Dependency Upgrades
 Spring Boot 4.2.0-M1 moves to new versions of several Spring projects:
