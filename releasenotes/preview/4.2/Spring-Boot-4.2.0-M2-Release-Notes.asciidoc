@@ -18,6 +18,17 @@ For changes in earlier milestones, please refer to:
 TIP: Check link:Spring-Boot-4.2.0-M2-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
 
+
+=== SSL Bundle Support for LDAP
+The auto-configured `LdapContextSource` can now connect over LDAPS using an SSL bundle.
+Configure the bundle to use with the `spring.ldap.ssl.bundle` property and an `ldaps://` URL in `spring.ldap.urls`, which is also switched to default to `ldaps://localhost:636` once a bundle is configured.
+If you only need the platform's default trust and key material rather than a bundle, set `spring.ldap.ssl.enabled` to `true` instead.
+
+Reloaded bundle key and trust material is picked up by subsequent connections automatically.
+
+See the {boot-docs}/reference/data/nosql.html#data.nosql.ldap.ssl[reference documentation] for more details.
+
+
 === Observability improvements
 
 ==== Common OTLP Configuration Fallback
