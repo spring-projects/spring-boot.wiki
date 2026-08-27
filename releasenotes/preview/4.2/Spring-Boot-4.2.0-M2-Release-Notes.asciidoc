@@ -18,16 +18,67 @@ For changes in earlier milestones, please refer to:
 TIP: Check link:Spring-Boot-4.2.0-M2-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
 
+=== LDAP support
 
-=== SSL Bundle Support for LDAP
+==== SSL Bundle Support for LDAP
 The auto-configured `LdapContextSource` can now connect over LDAPS using an SSL bundle.
 Configure the bundle to use with the `spring.ldap.ssl.bundle` property and an `ldaps://` URL in `spring.ldap.urls`, which is also switched to default to `ldaps://localhost:636` once a bundle is configured.
 If you only need the platform's default trust and key material rather than a bundle, set `spring.ldap.ssl.enabled` to `true` instead.
 
 Reloaded bundle key and trust material is picked up by subsequent connections automatically.
 
-See the {boot-docs}/reference/data/nosql.html#data.nosql.ldap.ssl[reference documentation] for more details.
+==== LDAPS Support for the Embedded LDAP Server
 
+The auto-configured LDAP client can now connect to the embedded LDAP server over LDAPS.
+Naming an SSL bundle with `spring.ldap.embedded.ssl.bundle` now configures both ends, so an
+auto-configured `LdapTemplate` or `LdapContextSource` can talk to the server without any
+client-side configuration:
+
+[source,yaml]
+----
+spring:
+  ldap:
+    base: "dc=spring,dc=io"
+    embedded:
+      base-dn: "dc=spring,dc=io"
+      ssl:
+        bundle: "example"
+----
+
+Whether the connection uses TLS at all is decided by the server, as it accepts nothing else,
+so `spring.ldap.ssl` is ignored. To give the client its own SSL configuration, define your
+own `LdapConnectionDetails` bean.
+
+==== Embedded LDAP Server Requires an SSL Bundle
+
+Setting `spring.ldap.embedded.ssl.enabled` to `true` without also setting
+`spring.ldap.embedded.ssl.bundle` used to start a plain LDAP listener, without an error or
+a log message. An SSL bundle is now required when SSL is enabled.
+
+==== Embedded LDAP Configures the Client That Connects to It
+
+Everything that describes a connection to the embedded server is now taken from the
+`spring.ldap.embedded` properties, as only the server can determine what a connection to it
+looks like. While an embedded server is used, these `spring.ldap` properties are ignored:
+
+* `spring.ldap.urls`, in favour of the port and scheme the server is listening on
+* `spring.ldap.username` and `spring.ldap.password`, in favour of
+  `spring.ldap.embedded.credential.username` and `spring.ldap.embedded.credential.password`,
+  as those are the only credentials the in-memory server accepts
+* `spring.ldap.ssl.enabled` and `spring.ldap.ssl.bundle`, in favour of
+  `spring.ldap.embedded.ssl.bundle`
+
+Of these, `spring.ldap.urls` and `spring.ldap.ssl.enabled` used to take effect. 
+A `spring.ldap` configuration meant for a production server therefore no longer has to be
+unset for a test to run against the embedded server. To configure the client differently,
+define your own `LdapConnectionDetails` bean.
+
+Because `spring.ldap.base-environment.*` now applies while the embedded server is used, a
+`java.naming.ldap.factory.socket` entry set there would be replaced by the socket factory
+of the SSL bundle. The application fails to start instead of using either silently. Use an
+SSL bundle or your own socket factory, not both.
+
+See the {boot-docs}/reference/data/nosql.html#data.nosql.ldap.ssl[reference documentation] for more details.
 
 === Observability improvements
 
