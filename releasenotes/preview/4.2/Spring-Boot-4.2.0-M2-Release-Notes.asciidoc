@@ -12,6 +12,12 @@ For changes in earlier milestones, please refer to:
 
 == Upgrading from Spring Boot 4.1
 
+=== Embedded LDAP Server Requires an SSL Bundle
+
+Setting `spring.ldap.embedded.ssl.enabled` to `true` without also setting
+`spring.ldap.embedded.ssl.bundle` used to start a plain LDAP listener, without an error or
+a log message. An SSL bundle is now required when SSL is enabled.
+
 
 
 == New and Noteworthy
@@ -48,12 +54,6 @@ spring:
 Whether the connection uses TLS at all is decided by the server, as it accepts nothing else,
 so `spring.ldap.ssl` is ignored. To give the client its own SSL configuration, define your
 own `LdapConnectionDetails` bean.
-
-==== Embedded LDAP Server Requires an SSL Bundle
-
-Setting `spring.ldap.embedded.ssl.enabled` to `true` without also setting
-`spring.ldap.embedded.ssl.bundle` used to start a plain LDAP listener, without an error or
-a log message. An SSL bundle is now required when SSL is enabled.
 
 ==== Embedded LDAP Configures the Client That Connects to It
 
