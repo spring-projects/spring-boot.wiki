@@ -80,6 +80,13 @@ SSL bundle or your own socket factory, not both.
 
 See the {boot-docs}/reference/data/nosql.html#data.nosql.ldap.ssl[reference documentation] for more details.
 
+
+==== Requiring Authentication with Embedded LDAP
+
+To configure the operation types that require authentication, set `spring.ldap.embedded.authentication-required-operation-types` to one or more of the values enumerated in `com.unboundid.ldap.sdk.OperationType`.
+
+
+
 === Observability improvements
 
 ==== Common OTLP Configuration Fallback
