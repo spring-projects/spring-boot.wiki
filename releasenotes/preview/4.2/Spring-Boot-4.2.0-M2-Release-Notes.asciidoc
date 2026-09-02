@@ -127,7 +127,7 @@ Numerous third-party dependencies have also been updated, some of the more notew
 === Miscellaneous
 Apart from the changes listed above, there have also been lots of minor tweaks and improvements including:
 
-* ...
+* The tools jar mode now has an sbom command to print the SBOM packaged in an uber jar or war.
 
 
 
