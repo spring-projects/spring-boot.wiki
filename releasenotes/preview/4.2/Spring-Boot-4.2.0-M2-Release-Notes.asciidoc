@@ -20,6 +20,13 @@ a log message. An SSL bundle is now required when SSL is enabled.
 
 
 
+=== Janino
+
+Following Logback removing support for Janino, Spring Boot's dependency management for Janino has been removed.
+If you are using Janino for another purpose, update your application's build to manage its version.
+
+
+
 == New and Noteworthy
 TIP: Check link:Spring-Boot-4.2.0-M2-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
