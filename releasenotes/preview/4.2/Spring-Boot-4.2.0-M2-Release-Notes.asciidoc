@@ -12,6 +12,37 @@ For changes in earlier milestones, please refer to:
 
 == Upgrading from Spring Boot 4.1
 
+
+
+=== Tomcat Properties
+
+
+
+==== Servlet-specific Properties
+
+Servlet-specific Tomcat configuration properties have moved beneath `server.tomcat.servlet`.
+The affected properties are:
+
+- `server.tomcat.additional-tld-skip-patterns`
+- `server.tomcat.redirect-context-root`
+- `server.tomcat.use-relative-redirects`
+
+The replacement properties are:
+
+- `server.tomcat.servlet.additional-tld-skip-patterns`
+- `server.tomcat.servlet.redirect-context-root`
+- `server.tomcat.servlet.use-relative-redirects`
+
+
+
+==== Use Relative Redirects
+
+`server.tomcat.servlet.use-relative-redirects` (and its deprecated predecessor `server.tomcat.use-relative-redirects`) now defaults to `true`.
+This aligns the property's default with Tomcat's default.
+To restore the old behavior, set `server.tomcat.servlet.-use-relative-redirects` to `false`.
+
+
+
 === Embedded LDAP Server Requires an SSL Bundle
 
 Setting `spring.ldap.embedded.ssl.enabled` to `true` without also setting
