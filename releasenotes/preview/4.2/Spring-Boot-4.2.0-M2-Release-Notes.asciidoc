@@ -165,6 +165,7 @@ Spring Boot 4.2.0-M2 moves to new versions of several Spring projects:
 * https://github.com/reactor/reactor/releases/tag/2026.0.0-M2[Reactor Bom 2026.0.0-M2]
 * https://github.com/spring-projects/spring-amqp/releases/tag/v4.2.0-M2[Spring AMQP 4.2.0-M2]
 * https://github.com/spring-projects/spring-data-bom/releases/tag/2026.1.0-M2[Spring Data 2026.1.0-M2]
+* https://github.com/spring-projects/spring-graphql/releases/tag/v2.1.0-M1[Spring GraphQL 2.1.0-M1]
 * https://github.com/spring-projects/spring-framework/releases/tag/v7.1.0-M2[Spring Framework 7.1.0-M2]
 * https://github.com/spring-projects/spring-graphql/releases/tag/v2.1.0-M1[Spring GraphQL 2.1.0-M1]
 * https://github.com/spring-projects/spring-integration/releases/tag/v7.2.0-M2[Spring Integration 7.2.0-M2]
@@ -174,6 +175,7 @@ Spring Boot 4.2.0-M2 moves to new versions of several Spring projects:
 Numerous third-party dependencies have also been updated, some of the more noteworthy of which are the following:
 
 * https://activemq.apache.org/components/artemis/download/release-notes-2.57.0[Artemis 2.57.0]
+* https://github.com/graphql-java/graphql-java/releases/tag/v26.1[GraphQL Java 26.1]
 * Groovy 5.1.2
 * https://github.com/h2database/h2database/releases/tag/version-2.5.250[H2 2.5.250]
 * https://github.com/HtmlUnit/htmlunit/releases/tag/5.5.0[HtmlUnit 5.5.0]
