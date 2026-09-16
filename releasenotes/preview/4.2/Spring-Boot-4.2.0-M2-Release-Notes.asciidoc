@@ -229,7 +229,7 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 
 * The tools jar mode now has an sbom command to print and export the SBOM packaged in an uber jar or war.
 * Multiple segments are now supported when configuring an additional health endpoint path.
-
+* The auto-configured Kafka listener can now be configured to await async results when it's stopping. To do so, set `spring.kafka.listener.await-async-results-on-stop` to `true`.
 
 
 == Deprecations in Spring Boot 4.2.0-M2
