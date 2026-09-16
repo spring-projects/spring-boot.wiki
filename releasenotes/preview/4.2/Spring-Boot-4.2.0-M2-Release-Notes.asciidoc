@@ -208,6 +208,7 @@ Numerous third-party dependencies have also been updated, some of the more notew
 Apart from the changes listed above, there have also been lots of minor tweaks and improvements including:
 
 * The tools jar mode now has an sbom command to print and export the SBOM packaged in an uber jar or war.
+* Multiple segments are now supported when configuring an additional health endpoint path.
 
 
 
