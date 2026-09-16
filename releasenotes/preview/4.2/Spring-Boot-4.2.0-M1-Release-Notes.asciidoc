@@ -93,7 +93,7 @@ Note that `buildWorkspace` and `launchCache` continue to support local caches (D
 Spring Boot 4.2.0-M1 moves to new versions of several Spring projects:
 
 * https://github.com/micrometer-metrics/micrometer/releases/tag/v1.18.0-M1[Micrometer 1.18.0-M1]
-* https://github.com/micrometer-metrics/tracing/releases/tag/v1.8.0-M2[Micrometer Tracing 1.8.0-M2]
+* https://github.com/micrometer-metrics/tracing/releases/tag/v1.8.0-M1[Micrometer Tracing 1.8.0-M1]
 * https://github.com/reactor/reactor/releases/tag/2026.0.0-M1[Reactor Bom 2026.0.0-M1]
 * https://github.com/spring-projects/spring-amqp/releases/tag/v4.2.0-M1[Spring AMQP 4.2.0-M1]
 * https://github.com/spring-projects/spring-batch/releases/tag/v6.1.0-M1[Spring Batch 6.1.0-M1]
