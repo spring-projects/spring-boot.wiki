@@ -393,6 +393,7 @@ Numerous third-party dependencies have been updated, some of the more noteworthy
 * https://documentation.red-gate.com/flyway/release-notes-and-older-versions/release-notes-for-flyway-engine[Flyway 12.4.0]
 * https://github.com/git-commit-id/git-commit-id-maven-plugin/releases/tag/v9.2.0[Git Commit ID Maven Plugin 9.2.0]
 * https://github.com/grpc/grpc-java/releases/tag/v1.80.0[Grpc Java 1.80.0]
+* https://github.com/hibernate/hibernate-orm/releases/tag/7.4.0[Hibernate 7.4]
 * https://in.relation.to/2025/11/07/hibernate-validator-9-1-0-Final/[Hibernate Validator 9.1]
 * https://github.com/HtmlUnit/htmlunit/releases/tag/4.21.0[HtmlUnit 4.21.0]
 * HttpClient5 5.6.1
