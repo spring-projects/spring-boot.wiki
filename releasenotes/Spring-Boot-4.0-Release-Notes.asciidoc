@@ -200,7 +200,7 @@ Numerous third-party dependencies have also been updated, some of the more notew
 * Groovy 5.0
 * https://github.com/google/gson/releases/tag/gson-parent-2.13.2[Gson 2.13.2]
 * https://github.com/h2database/h2database/releases/tag/version-2.4.240[H2 2.4]
-* https://github.com/hibernate/hibernate-orm/releases/tag/7.1.0[Hibernate 7.1]
+* https://github.com/hibernate/hibernate-orm/releases/tag/7.2.0[Hibernate 7.2]
 * https://hibernate.org/validator/releases/9.0/#whats-new[Hibernate Validator 9.0]
 * HikariCP 7.0
 * https://github.com/HtmlUnit/htmlunit/releases/tag/4.16.0[HtmlUnit 4.16.0]
