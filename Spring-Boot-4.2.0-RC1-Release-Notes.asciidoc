@@ -17,6 +17,20 @@ For changes in earlier milestones, please refer to:
 TIP: Check link:Spring-Boot-4.2.0-RC1-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
 
+=== Default Buildpacks Builder Changed to Ubuntu Resolute
+
+The default builder used by the Maven and Gradle plugins to build OCI images is now `paketobuildpacks/ubuntu-resolute-builder`, replacing `paketobuildpacks/builder-noble-java-tiny`.
+Images are now based on Ubuntu 26.04 instead of 24.04.
+
+When `builder` is not configured, the run image defaults to `paketobuildpacks/ubuntu-resolute-run-tiny:latest`, which, like before, does not include a shell.
+When `builder` is configured, even to `paketobuildpacks/ubuntu-resolute-builder`, the run image from the builder metadata is used, which is `paketobuildpacks/ubuntu-resolute-run:latest` and includes a shell.
+
+The run image is no longer pinned to a specific version by the builder.
+If you need reproducible images, set both `builder` and `runImage` to specific versions.
+
+To keep using the previous builder, set `builder` to `paketobuildpacks/builder-noble-java-tiny`.
+
+
 === Dependency Upgrades
 Spring Boot 4.2.0-RC1 moves to new versions of several Spring projects:
 
