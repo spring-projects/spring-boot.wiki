@@ -31,6 +31,14 @@ If you need reproducible images, set both `builder` and `runImage` to specific v
 To keep using the previous builder, set `builder` to `paketobuildpacks/builder-noble-java-tiny`.
 
 
+
+=== Run Image Compatibility Check Uses OS Distribution
+
+The Maven and Gradle plugins no longer compare the deprecated stack IDs of the builder and run image.
+Instead, they compare the OS distribution taken from the `io.buildpacks.base.distro.*` labels, falling back to the `io.buildpacks.stack.distro.*` labels.
+A warning is logged if the name or version differs, for example when using a `paketobuildpacks/ubuntu-noble-run` run image with the default resolute builder.
+
+
 === Dependency Upgrades
 Spring Boot 4.2.0-RC1 moves to new versions of several Spring projects:
 
