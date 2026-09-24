@@ -23,7 +23,7 @@ The default builder used by the Maven and Gradle plugins to build OCI images is 
 Images are now based on Ubuntu 26.04 instead of 24.04.
 
 When `builder` is not configured, the run image defaults to `paketobuildpacks/ubuntu-resolute-run-tiny:latest`, which, like before, does not include a shell.
-When `builder` is configured, even to `paketobuildpacks/ubuntu-resolute-builder`, the run image from the builder metadata is used, which is `paketobuildpacks/ubuntu-resolute-run:latest` and includes a shell.
+When `builder` is configured, the run image from the builder metadata is used, which is `paketobuildpacks/ubuntu-resolute-run:latest` and includes a shell.
 
 The run image is no longer pinned to a specific version by the builder.
 If you need reproducible images, set both `builder` and `runImage` to specific versions.
