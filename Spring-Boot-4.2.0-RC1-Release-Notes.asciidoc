@@ -39,7 +39,14 @@ Instead, they compare the OS distribution taken from the `io.buildpacks.base.dis
 A warning is logged if the name or version differs, for example when using a `paketobuildpacks/ubuntu-noble-run` run image with the default resolute builder.
 
 
+=== Properties Properties Fail Support
+
+The `spring-boot-properties-migrator` now includes a property that be set to fail the application on errors or warnings.
+See the {boot-docs}/upgrading.html#upgrading.to-feature[updated documentation] for details.
+
+
 === Dependency Upgrades
+
 Spring Boot 4.2.0-RC1 moves to new versions of several Spring projects:
 
 * TBD
