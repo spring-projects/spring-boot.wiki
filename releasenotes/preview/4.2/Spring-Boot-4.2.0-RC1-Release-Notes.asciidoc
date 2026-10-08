@@ -13,8 +13,11 @@ For changes in earlier milestones, please refer to:
 
 == Upgrading from Spring Boot 4.1
 
+
+
 == New and Noteworthy
 TIP: Check link:Spring-Boot-4.2.0-RC1-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
+
 
 
 === Default Buildpacks Builder Changed to Ubuntu Resolute
@@ -39,29 +42,33 @@ Instead, they compare the OS distribution taken from the `io.buildpacks.base.dis
 A warning is logged if the name or version differs, for example when using a `paketobuildpacks/ubuntu-noble-run` run image with the default resolute builder.
 
 
+
 === Properties Properties Fail Support
 
 The `spring-boot-properties-migrator` now includes a property that be set to fail the application on errors or warnings.
 See the {boot-docs}/upgrading.html#upgrading.to-feature[updated documentation] for details.
 
 
+
 === Dependency Upgrades
 
 Spring Boot 4.2.0-RC1 moves to new versions of several Spring projects:
 
-* TBD
+* ...
 
 Numerous third-party dependencies have also been updated, some of the more noteworthy of which are the following:
 
-* TBD
+* ...
 
 
 
 === Miscellaneous
 Apart from the changes listed above, there have also been lots of minor tweaks and improvements including:
 
-* TBD
+* ...
+
+
 
 == Deprecations in Spring Boot 4.2.0-RC1
 
-* TBD
+* ...
