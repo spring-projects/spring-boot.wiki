@@ -73,6 +73,7 @@ Numerous third-party dependencies have also been updated, some of the more notew
 * https://commons.apache.org/proper/commons-lang/changes.html#a3.21.0[Commons Lang3 3.21.0]
 * https://github.com/infinispan/infinispan/releases/tag/16.3.0[Infinispan 16.3.0]
 * https://github.com/mockito/mockito/releases/tag/v5.24.0[Mockito 5.24.0]
+* https://github.com/neo4j/neo4j-java-driver/releases/tag/6.3.0[Neo4j Java Driver 6.3.0]
 * https://github.com/ascopes/protobuf-maven-plugin/releases/tag/v5.1.11[Protobuf Maven Plugin 5.1.11]
 * https://github.com/SeleniumHQ/selenium/releases/tag/selenium-4.50.0[Selenium 4.50.0]
 * https://github.com/xmlunit/xmlunit/releases/tag/v2.14.0[XmlUnit2 2.14.0]
