@@ -49,7 +49,7 @@ The `spring.data.jpa.repositories.bootstrap-mode` property has been refined to b
 
 === Tomcat Temporary Directory
 
-By default, Tomcat uses a temporary directory for is base directory.
+By default, Tomcat uses a temporary directory for its base directory.
 This directory is now cleaned up when the context is closed. If you require the directory to be longer-lived, configure a location using `server.tomcat.basedir`.
 
 
