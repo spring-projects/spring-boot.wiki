@@ -89,9 +89,9 @@ Numerous third-party dependencies have also been updated, some of the more notew
 === Miscellaneous
 Apart from the changes listed above, there have also been lots of minor tweaks and improvements including:
 
-* Add support for extracting war files with `jarmode=tools`.
-* Add support for random root passwords in MariaDB and MySQL Docker Compose integration.
-* ADd Support for `RABBITMQ_DEFAULT_VHOST` in Docker Compose RabbitMQ integration.
+* `jarmode=tools` can now extract war files
+* Random root passwords are now supported in MariaDB and MySQL Docker Compose integration
+* `RABBITMQ_DEFAULT_VHOST` is now supported in Docker Compose RabbitMQ integration
 
 
 
