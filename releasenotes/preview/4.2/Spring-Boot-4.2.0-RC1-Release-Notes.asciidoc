@@ -92,6 +92,7 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 * `jarmode=tools` can now extract war files
 * Random root passwords are now supported in MariaDB and MySQL Docker Compose integration
 * `RABBITMQ_DEFAULT_VHOST` is now supported in Docker Compose RabbitMQ integration
+* Tomcat's `Server` can now be customized using a `TomcatServerCustomizer` that's defined as a bean or registered directly with the web server factory
 
 
 
