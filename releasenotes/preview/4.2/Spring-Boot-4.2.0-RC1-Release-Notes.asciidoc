@@ -74,6 +74,7 @@ Numerous third-party dependencies have also been updated, some of the more notew
 * https://github.com/HtmlUnit/htmlunit/releases/tag/5.6.0[HtmlUnit 5.6.0]
 * https://github.com/infinispan/infinispan/releases/tag/16.3.0[Infinispan 16.3.0]
 * https://github.com/mockito/mockito/releases/tag/v5.24.0[Mockito 5.24.0]
+* https://dev.mysql.com/doc/relnotes/connector-j/en/news-26-7-0.html[MySQL 26.7.0]
 * https://github.com/neo4j/neo4j-java-driver/releases/tag/6.3.0[Neo4j Java Driver 6.3.0]
 * https://github.com/open-telemetry/opentelemetry-java/releases/tag/v1.66.0[OpenTelemetry 1.66.0]
 * https://github.com/ascopes/protobuf-maven-plugin/releases/tag/v5.1.11[Protobuf Maven Plugin 5.1.11]
