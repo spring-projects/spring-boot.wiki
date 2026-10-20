@@ -58,12 +58,17 @@ Spring Boot 4.2.0-RC1 moves to new versions of several Spring projects:
 * https://github.com/micrometer-metrics/tracing/releases/tag/v1.8.0-RC1[Micrometer Tracing 1.8.0-RC1]
 * https://github.com/reactor/reactor/releases/tag/2026.0.0-RC1[Reactor Bom 2026.0.0-RC1]
 * https://github.com/spring-projects/spring-amqp/releases/tag/v4.2.0-RC1[Spring AMQP 4.2.0-RC1]
+* https://github.com/spring-projects/spring-batch/releases/tag/v6.1.0-RC1[Spring Batch 6.1.0-RC1]
 * https://github.com/spring-projects/spring-data-bom/releases/tag/2026.1.0-RC1[Spring Data 2026.1.0-RC1]
 * https://github.com/spring-projects/spring-graphql/releases/tag/v2.1.0-RC1[Spring GraphQL 2.1.0-RC1]
 * https://github.com/spring-projects/spring-hateoas/releases/tag/3.2.0-RC1[Spring HATEOAS 3.2.0-RC1]
 * https://github.com/spring-projects/spring-framework/releases/tag/v7.1.0-RC1[Spring Framework 7.1.0-RC1]
 * https://github.com/spring-projects/spring-integration/releases/tag/v7.2.0-RC1[Spring Integration 7.2.0-RC1]
 * https://github.com/spring-projects/spring-kafka/releases/tag/v4.2.0-RC1[Spring Kafka 4.2.0-RC1]
+* https://github.com/spring-projects/spring-ldap/releases/tag/4.2.0-RC1[Spring LDAP 4.2.0-RC1]
+* https://github.com/spring-projects/spring-restdocs/releases/tag/v4.1.0-RC1[Spring REST Docs 4.1.0-RC1]
+* https://github.com/spring-projects/spring-security/releases/tag/7.2.0-RC1[Spring Security 7.2.0-RC1]
+* https://github.com/spring-projects/spring-session/releases/tag/4.2.0-RC1[Spring Session 4.2.0-RC1]
 * https://github.com/spring-projects/spring-ws/releases/tag/v5.1.0-RC1[Spring WS 5.1.0-RC1]
 
 
