@@ -43,10 +43,20 @@ A warning is logged if the name or version differs, for example when using a `pa
 
 
 
-=== Properties Properties Fail Support
+=== Properties Migrator Fail Support
 
-The `spring-boot-properties-migrator` now includes a property that be set to fail the application on errors or warnings.
+The `spring-boot-properties-migrator` now includes a property that can be set to fail the application on errors or warnings.
 See the {boot-docs}/upgrading.html#upgrading.to-feature[updated documentation] for details.
+
+
+
+=== Startup Performance Improvements
+
+Classes and resources are now looked up directly in the nested jars of an executable jar, instead of opening a URL connection for every nested jar on every lookup.
+This reduces startup time and the memory allocated during startup.
+Reading deflated nested jar entries and resolving cached resources has also been optimized.
+
+Sorting of auto-configuration classes and DevTools restarts are now faster as well.
 
 
 
@@ -60,9 +70,9 @@ Spring Boot 4.2.0-RC1 moves to new versions of several Spring projects:
 * https://github.com/spring-projects/spring-amqp/releases/tag/v4.2.0-RC1[Spring AMQP 4.2.0-RC1]
 * https://github.com/spring-projects/spring-batch/releases/tag/v6.1.0-RC1[Spring Batch 6.1.0-RC1]
 * https://github.com/spring-projects/spring-data-bom/releases/tag/2026.1.0-RC1[Spring Data 2026.1.0-RC1]
+* https://github.com/spring-projects/spring-framework/releases/tag/v7.1.0-RC1[Spring Framework 7.1.0-RC1]
 * https://github.com/spring-projects/spring-graphql/releases/tag/v2.1.0-RC1[Spring GraphQL 2.1.0-RC1]
 * https://github.com/spring-projects/spring-hateoas/releases/tag/3.2.0-RC1[Spring HATEOAS 3.2.0-RC1]
-* https://github.com/spring-projects/spring-framework/releases/tag/v7.1.0-RC1[Spring Framework 7.1.0-RC1]
 * https://github.com/spring-projects/spring-integration/releases/tag/v7.2.0-RC1[Spring Integration 7.2.0-RC1]
 * https://github.com/spring-projects/spring-kafka/releases/tag/v4.2.0-RC1[Spring Kafka 4.2.0-RC1]
 * https://github.com/spring-projects/spring-ldap/releases/tag/4.2.0-RC1[Spring LDAP 4.2.0-RC1]
@@ -74,16 +84,26 @@ Spring Boot 4.2.0-RC1 moves to new versions of several Spring projects:
 
 Numerous third-party dependencies have also been updated, some of the more noteworthy of which are the following:
 
-* https://github.com/ben-manes/caffeine/releases/tag/v3.3.0[Caffeine 3.3.0]
+* https://github.com/ben-manes/caffeine/releases/tag/v3.3.1[Caffeine 3.3.1]
+* https://github.com/FasterXML/java-classmate/tree/classmate-1.8.0[Classmate 1.8.0]
 * https://commons.apache.org/proper/commons-lang/changes.html#a3.21.0[Commons Lang3 3.21.0]
+* https://docs.couchbase.com/java-sdk/current/project-docs/sdk-release-notes.html[Couchbase Client 3.13.0]
+* https://github.com/grpc/grpc-java/releases/tag/v1.84.1[gRPC Java 1.84.1]
 * https://github.com/HtmlUnit/htmlunit/releases/tag/5.6.0[HtmlUnit 5.6.0]
 * https://github.com/infinispan/infinispan/releases/tag/16.3.0[Infinispan 16.3.0]
+* https://downloads.apache.org/kafka/4.4.0/RELEASE_NOTES.html[Kafka 4.4.0]
+* https://github.com/redis/lettuce/releases/tag/7.8.0.RELEASE[Lettuce 7.8.0]
 * https://github.com/mockito/mockito/releases/tag/v5.24.0[Mockito 5.24.0]
+* https://github.com/mongodb/mongo-java-driver/releases/tag/r5.13.0[MongoDB 5.13.0]
 * https://dev.mysql.com/doc/relnotes/connector-j/en/news-26-7-0.html[MySQL 26.7.0]
 * https://github.com/neo4j/neo4j-java-driver/releases/tag/6.3.0[Neo4j Java Driver 6.3.0]
-* https://github.com/open-telemetry/opentelemetry-java/releases/tag/v1.66.0[OpenTelemetry 1.66.0]
+* https://github.com/open-telemetry/opentelemetry-java/releases/tag/v1.67.0[OpenTelemetry 1.67.0]
+* https://github.com/prometheus/client_java/releases/tag/v1.10.0[Prometheus Client 1.10.0]
+* https://github.com/protocolbuffers/protobuf/releases/tag/v4.36.2[Protobuf Java 4.36.2]
 * https://github.com/ascopes/protobuf-maven-plugin/releases/tag/v5.1.11[Protobuf Maven Plugin 5.1.11]
+* https://qpid.apache.org/releases/qpid-protonj2-1.4.0/release-notes.html[Qpid ProtonJ2 1.4.0]
 * https://github.com/rabbitmq/rabbitmq-amqp-java-client/releases/tag/v1.6.0[RabbitMQ AMQP Client 1.6.0]
+* https://github.com/rabbitmq/rabbitmq-java-client/releases/tag/v5.37.0[RabbitMQ Client 5.37.0]
 * https://github.com/rabbitmq/rabbitmq-stream-java-client/releases/tag/v1.12.0[RabbitMQ Stream Client 1.12.0]
 * https://github.com/SeleniumHQ/selenium/releases/tag/selenium-4.51.0[Selenium 4.51.0]
 * https://github.com/SeleniumHQ/htmlunit-driver/releases/tag/4.51.0[Selenium HtmlUnit 4.51.0]
@@ -95,7 +115,8 @@ Numerous third-party dependencies have also been updated, some of the more notew
 === Miscellaneous
 Apart from the changes listed above, there have also been lots of minor tweaks and improvements including:
 
-* `jarmode=tools` can now extract war files
+* `jarmode=tools extract` no longer fails on executable wars with provided-scope libraries
+* Caffeine's async cache mode can be enabled by setting `spring.cache.caffeine.cache-mode` to `async`
 * Random root passwords are now supported in MariaDB and MySQL Docker Compose integration
 * `RABBITMQ_DEFAULT_VHOST` is now supported in Docker Compose RabbitMQ integration
 * Tomcat's `Server` can now be customized using a `TomcatServerCustomizer` that's defined as a bean or registered directly with the web server factory
