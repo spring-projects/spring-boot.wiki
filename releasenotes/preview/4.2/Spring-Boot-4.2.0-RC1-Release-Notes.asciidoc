@@ -115,11 +115,11 @@ Numerous third-party dependencies have also been updated, some of the more notew
 === Miscellaneous
 Apart from the changes listed above, there have also been lots of minor tweaks and improvements including:
 
-* `jarmode=tools extract` no longer fails on executable wars with provided-scope libraries
-* Caffeine's async cache mode can be enabled by setting `spring.cache.caffeine.cache-mode` to `async`
-* Random root passwords are now supported in MariaDB and MySQL Docker Compose integration
-* `RABBITMQ_DEFAULT_VHOST` is now supported in Docker Compose RabbitMQ integration
-* Tomcat's `Server` can now be customized using a `TomcatServerCustomizer` that's defined as a bean or registered directly with the web server factory
+* `jarmode=tools extract` no longer fails on executable wars with provided-scope libraries.
+* Caffeine's async cache mode can be enabled by setting `spring.cache.caffeine.cache-mode` to `async`.
+* Random root passwords are now supported in MariaDB and MySQL Docker Compose integration.
+* `RABBITMQ_DEFAULT_VHOST` is now supported in Docker Compose RabbitMQ integration.
+* Tomcat's `Server` can now be customized using a `TomcatServerCustomizer` that's defined as a bean or registered directly with the web server factory.
 
 
 
