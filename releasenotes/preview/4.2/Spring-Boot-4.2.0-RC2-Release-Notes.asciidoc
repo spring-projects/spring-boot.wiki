@@ -25,8 +25,42 @@ If you were relying on database 0, remove the `spring.data.redis.database` prope
 
 
 
+=== X-Forwarded-Prefix Ignored by Default with Reactor Netty
+With `server.forward-headers-strategy=native`, Reactor Netty no longer uses the `X-Forwarded-Prefix` header to determine the context path.
+This aligns with the `framework` strategy, where `spring.webflux.forwarded-headers.use-forwarded-prefix` defaults to `false`.
+
+If your proxy sets the header and you rely on it, set `server.netty.forwarded-headers.use-forwarded-prefix` to `true`.
+
+
+
+=== Unsupported SSL Bundle Options Fail Startup
+SSL bundle `options.ciphers` and `options.enabled-protocols` were silently ignored by components that cannot apply them.
+The application now fails to start if an SSL bundle with options is used by:
+
+* gRPC clients and servers
+* the LDAP client and the embedded LDAP server
+* OTLP tracing and logging exporters
+
+This is consistent with MongoDB and Couchbase.
+If you're impacted, remove the options from the bundle, or use a separate bundle without options for these components.
+
+
+
 == New and Noteworthy
 TIP: Check link:Spring-Boot-4.2.0-RC2-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
+
+
+
+=== RabbitMQ AMQP 1.0 Refinements
+The RabbitMQ AMQP 1.0 support introduced in 4.2.0-M1 has been refined:
+
+* `spring.amqp.rabbitmq.username` and `spring.amqp.rabbitmq.password` no longer default to `guest`.
+  Without credentials, the client authenticates anonymously.
+  The same applies to RabbitMQ Docker Compose integration when `RABBITMQ_DEFAULT_USER` and `RABBITMQ_DEFAULT_PASS` are not set.
+* The port defaults to `5671` when `spring.amqp.rabbitmq.ssl.bundle` is set.
+* `spring.amqp.rabbitmq.template.exchange` and `spring.amqp.rabbitmq.template.routing-key` no longer default to an empty string, as the AMQP 1.0 template does not support the default exchange.
+* The health indicator key is now `amqprabbit` instead of `rabbit`, so that it can co-exist with the AMQP 0.9 health indicator.
+  Use `management.health.amqprabbit.enabled` to disable it, and update health group includes accordingly.
 
 
 
@@ -40,17 +74,35 @@ Spring Boot 4.2.0-RC2 moves to new versions of several Spring projects:
 
 Numerous third-party dependencies have also been updated, some of the more noteworthy of which are the following:
 
-* ...
+* https://activemq.apache.org/components/classic/download/classic-06-03-03[ActiveMQ 6.3.3]
+* https://github.com/eclipse-aspectj/aspectj/blob/master/docs/release/README-1.9.27.adoc[AspectJ 1.9.27]
+* https://github.com/raphw/byte-buddy/releases/tag/byte-buddy-1.18.17[Byte Buddy 1.18.17]
+* https://github.com/hibernate/hibernate-orm/releases/tag/7.4.14[Hibernate 7.4.14.Final]
+* https://github.com/infinispan/infinispan/releases/tag/16.3.1[Infinispan 16.3.1]
+* https://github.com/FasterXML/jackson/wiki/Jackson-Release-2.21.8[Jackson 2 Bom 2.21.8]
+* https://github.com/FasterXML/jackson/wiki/Jackson-Release-3.1.8[Jackson Bom 3.1.8]
+* https://github.com/netplex/json-smart-v2/releases/tag/v2.6.1[Json-smart 2.6.1]
+* https://mariadb.com/kb/en/mariadb-connector-j-3-5-11-release-notes[MariaDB 3.5.11]
+* https://github.com/apache/maven-surefire/releases/tag/surefire-3.6.1[Maven Failsafe Plugin 3.6.1]
+* https://github.com/apache/maven-surefire/releases/tag/surefire-3.6.1[Maven Surefire Plugin 3.6.1]
+* https://github.com/microsoft/mssql-jdbc/releases/tag/v13.6.2[MSSQL JDBC 13.6.2.jre11]
+* https://dev.mysql.com/doc/relnotes/connector-j/en/news-26-10-0.html[MySQL 26.10.0]
+* https://github.com/graalvm/native-build-tools/releases/tag/1.1.18[Native Build Tools Plugin 1.1.18]
+* https://github.com/netty/netty/releases/tag/netty-4.2.20.Final[Netty 4.2.20.Final]
+* https://github.com/ascopes/protobuf-maven-plugin/releases/tag/v5.1.12[Protobuf Maven Plugin 5.1.12]
+* https://github.com/pingidentity/ldapsdk/releases/tag/7.0.6[UnboundID LDAPSDK 7.0.6]
 
 
 
 === Miscellaneous
 Apart from the changes listed above, there have also been lots of minor tweaks and improvements including:
 
-* ...
+* SSL bundle reloading is no longer supported by the LDAP client, as there is no official API to support it.
+* Setting `management.observations.conventions` to `open-telemetry` now enables OpenTelemetry's semantic conventions, as documented.
+  Previously, neither Micrometer's nor OpenTelemetry's conventions were applied.
 
 
 
 == Deprecations in Spring Boot 4.2.0-RC2
 
-* ...
+* None.
