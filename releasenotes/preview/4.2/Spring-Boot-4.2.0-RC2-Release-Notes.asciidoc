@@ -25,11 +25,11 @@ If you were relying on database 0, remove the `spring.data.redis.database` prope
 
 
 
-=== X-Forwarded-Prefix Ignored by Default with Reactor Netty
+=== X-Forwarded-Prefix Ignored by Default with WebFlux
 With `server.forward-headers-strategy=native`, Reactor Netty no longer uses the `X-Forwarded-Prefix` header to determine the context path.
-This aligns with the `framework` strategy, where `spring.webflux.forwarded-headers.use-forwarded-prefix` defaults to `false`.
+The same applies to the `framework` strategy with WebFlux.
 
-If your proxy sets the header and you rely on it, set `server.netty.forwarded-headers.use-forwarded-prefix` to `true`.
+If your proxy sets the header and you rely on it, set `server.netty.forwarded-headers.use-forwarded-prefix` (`native`) or `spring.webflux.forwarded-headers.use-forwarded-prefix` (`framework`) to `true`.
 
 
 
