@@ -175,6 +175,17 @@ If you were relying on database 0, remove the `spring.data.redis.database` prope
 
 
 
+=== WebFlux Multipart Limits
+Aligning with Spring Framework 7.1, WebFlux multipart requests are now limited by default:
+
+* `spring.webflux.multipart.max-disk-usage-per-part` defaults to `1MB`, previously unlimited.
+* `spring.webflux.multipart.max-parts` defaults to `50`, previously unlimited.
+
+Requests that exceed these limits now fail.
+If your application accepts larger uploads or more parts, raise the limits, or set them to `-1` to remove them.
+
+
+
 === Unsupported SSL Bundle Options Fail Startup
 SSL bundle `options.ciphers` and `options.enabled-protocols` were silently ignored by components that cannot apply them.
 The application now fails to start if an SSL bundle with options is used by:
