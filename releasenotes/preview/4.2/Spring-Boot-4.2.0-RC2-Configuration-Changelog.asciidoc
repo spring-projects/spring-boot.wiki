@@ -1,0 +1,69 @@
+Configuration property changes between `4.2.0-RC1` and `4.2.0-RC2`
+
+
+
+== Default Changed in 4.2.0-RC2
+
+|======================
+| Key | Old Default | New Default
+
+| `spring.amqp.rabbitmq.password`
+| `guest`
+|
+
+| `spring.amqp.rabbitmq.template.exchange`
+| ``
+|
+
+| `spring.amqp.rabbitmq.template.routing-key`
+| ``
+|
+
+| `spring.amqp.rabbitmq.username`
+| `guest`
+|
+|======================
+
+
+
+== Deprecated in 4.2.0-RC2
+
+_None_.
+
+
+
+== Added in 4.2.0-RC2
+
+|======================
+| Key | Default value | Description
+
+| `management.health.hazelcast.enabled`
+| `true`
+| Whether to enable Hazelcast health check.
+
+| `management.health.r2dbc.enabled`
+| `true`
+| Whether to enable R2DBC health check.
+
+| `server.netty.forwarded-headers.use-forwarded-prefix`
+| `false`
+| Whether to use the "X-Forwarded-Prefix" header to determine the context path.
+
+| `server.tomcat.max-locale-count`
+| `10`
+| Maximum number of locales that will be parsed from the Accept-Language header of a request.
+
+| `spring.batch.jdbc.database-type`
+|
+| Database type to use.
+
+| `spring.datasource.oracleucp.background-validation-interval`
+|
+|
+|======================
+
+
+
+== Removed in 4.2.0-RC2
+
+_None_.

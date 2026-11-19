@@ -1,0 +1,45 @@
+Configuration property changes between `4.2.0-M2` and `4.2.0-RC1`
+
+
+
+== Default Changed in 4.2.0-RC1
+
+|======================
+| Key | Old Default | New Default
+
+| `spring.webflux.multipart.max-disk-usage-per-part`
+| `-1B`
+| `1MB`
+
+| `spring.webflux.multipart.max-parts`
+| `-1`
+| `50`
+|======================
+
+
+
+== Deprecated in 4.2.0-RC1
+
+_None_.
+
+
+
+== Added in 4.2.0-RC1
+
+|======================
+| Key | Default value | Description
+
+| `spring.cache.caffeine.cache-mode`
+| `native`
+| Mode to use for configured cache names or caches created on demand.
+
+| `spring.properties.migrator.fail`
+| `never`
+| When the application should fail to start because of configuration keys that need to be migrated.
+|======================
+
+
+
+== Removed in 4.2.0-RC1
+
+_None_.
