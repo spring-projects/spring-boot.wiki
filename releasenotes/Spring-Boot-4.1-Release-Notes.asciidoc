@@ -73,7 +73,7 @@ The supported version of jOOQ is now 3.20 which requires Java 21 or later.
 
 
 == New and Noteworthy
-TIP: Check link:Spring-Boot-4.1.0-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
+TIP: Check link:Spring-Boot-4.1-Configuration-Changelog[the configuration changelog] for a complete overview of the changes in configuration.
 
 
 
