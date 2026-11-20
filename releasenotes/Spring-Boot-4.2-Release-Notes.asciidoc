@@ -143,9 +143,9 @@ To keep using the previous builder, set `builder` to `paketobuildpacks/builder-n
 
 
 ==== Incompatibility with Spring Cloud Bindings
-The Spring Boot Buildpack automatically configures the use of Spring Cloud Bindings, https://github.com/spring-cloud/spring-cloud-bindings/issues/116[which is not compatible with Spring Boot 4.2].
+The https://github.com/paketo-buildpacks/spring-boot[Paketo Spring Boot buildpack] automatically configures the use of Spring Cloud Bindings, https://github.com/spring-cloud/spring-cloud-bindings/issues/116[which is not compatible with Spring Boot 4.2].
 This causes a startup failure as the `org.springframework.boot.env.EnvironmentPostProcessor` class cannot be found.
-Until this is addressed in Spring Cloud Bindings or in the Spring Boot buildpack[https://github.com/paketo-buildpacks/spring-boot/issues/690], disable the bindings by setting the `BP_SPRING_CLOUD_BINDINGS_DISABLED` environment variable to `true` when building the image.
+Until this is addressed in Spring Cloud Bindings or in the https://github.com/paketo-buildpacks/spring-boot/issues/690[Paketo Spring Boot buildpack], disable the bindings by setting the `BP_SPRING_CLOUD_BINDINGS_DISABLED` environment variable to `true` when building the image.
 
 
 
