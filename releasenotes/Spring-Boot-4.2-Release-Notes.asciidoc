@@ -125,7 +125,10 @@ To restore the old behavior, set `server.tomcat.servlet.use-relative-redirects` 
 
 
 
-=== Default Buildpacks Builder Changed to Ubuntu Resolute
+=== Buildpacks
+
+
+==== Default Buildpacks Builder Changed to Ubuntu Resolute
 The default builder used by the Maven and Gradle plugins to build OCI images is now `paketobuildpacks/ubuntu-resolute-builder`, replacing `paketobuildpacks/builder-noble-java-tiny`.
 Images are now based on Ubuntu 26.04 instead of 24.04.
 
@@ -136,6 +139,13 @@ The run image is no longer pinned to a specific version by the builder.
 If you need reproducible images, set both `builder` and `runImage` to specific versions.
 
 To keep using the previous builder, set `builder` to `paketobuildpacks/builder-noble-java-tiny`.
+
+
+
+==== Incompatibility with Spring Cloud Bindings
+The Spring Boot Buildpack automatically configures the use of Spring Cloud Bindings, https://github.com/spring-cloud/spring-cloud-bindings/issues/116[which is not compatible with Spring Boot 4.2].
+This causes a startup failure as the `org.springframework.boot.env.EnvironmentPostProcessor` class cannot be found.
+Until this is addressed in Spring Cloud Bindings or in the Spring Boot buildpack[https://github.com/paketo-buildpacks/spring-boot/issues/690], disable the bindings by setting the `BP_SPRING_CLOUD_BINDINGS_DISABLED` environment variable to `true` when building the image.
 
 
 
