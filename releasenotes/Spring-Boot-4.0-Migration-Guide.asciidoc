@@ -1064,6 +1064,13 @@ As a result, you can no longer override the version of Spring Authorization Serv
 If you need to do this going forward, use `spring-security.version`.
 
 
+==== Dependency Management for REST Assured
+
+Dependency management for REST Assured has been removed.
+
+If your application uses REST Assured, an explicit version is now required.
+
+
 
 ==== Classic Uber-Jar Loader Support
 
