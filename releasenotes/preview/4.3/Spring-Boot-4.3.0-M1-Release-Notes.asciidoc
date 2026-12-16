@@ -37,6 +37,6 @@ Numerous third-party dependencies have also been updated, some of the more notew
 === Miscellaneous
 Apart from the changes listed above, there have also been lots of minor tweaks and improvements including:
 
-* ...
+* The listen address of the auto-configured Embedded LDAP server can be configured with `spring.ldap.embedded.address`.
 
 == Deprecations in Spring Boot 4.3.0-M1
