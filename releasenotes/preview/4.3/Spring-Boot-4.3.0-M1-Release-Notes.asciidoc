@@ -39,5 +39,6 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 
 * The listen address of the auto-configured Embedded LDAP server can be configured with `spring.ldap.embedded.address`.
 * B3 headers are only extracted once when both B3 propagation formats are consumed.
+* The response timeout when making requests to Elasticsearch can be configured with `spring.elasticsearch.response-timeout`.
 
 == Deprecations in Spring Boot 4.3.0-M1
