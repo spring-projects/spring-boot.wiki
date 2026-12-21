@@ -25,6 +25,14 @@ TIP: Check link:Spring-Boot-4.3.0-M1-Configuration-Changelog[the configuration c
 
 
 
+=== Consistent Handling of Docker Compose Containers with Unsupported Environment Variables
+Previously, the Docker Compose support for MongoDB and Elasticsearch would fail fast if an unsupported `*_FILE` environment variable was present.
+A number of other integrations did not do so.
+This led to later failures, often only at connection time.
+
+The Docker Compose support for ClickHouse, MariaDB, MySQL, Neo4J, and Postgres now also fails fast.
+
+
 === Dependency Upgrades
 Spring Boot 4.3.0-M1 moves to new versions of several Spring projects:
 
